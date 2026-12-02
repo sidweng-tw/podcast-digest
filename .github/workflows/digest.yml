@@ -3,6 +3,7 @@ name: podcast-digest
 on:
   schedule:
     - cron: '0 9 * * *'     # 台北每天 17:00；GitHub 排程常延遲約 10 分鐘
+    - cron: '30 12 * * *'   # 台北每天 20:30：補抓 18:00 才更新的節目（如 DIGITIMES每日新聞），趕上 21:52 的摘要；已處理集數由 state/seen.json 去重
   workflow_dispatch:
     inputs:
       dryrun:
