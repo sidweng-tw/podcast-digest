@@ -13,7 +13,8 @@
   },
   {
     "name": "聽天下",
-    "feed": "https://feeds.soundon.fm/podcasts/e0baca98-490d-4f44-83c9-32f8ec8eec45.xml"
+    "feed": "https://feeds.soundon.fm/podcasts/e0baca98-490d-4f44-83c9-32f8ec8eec45.xml",
+    "title_exclude": "【天下零時差"
   },
   {
     "name": "沈雲驄說財經",
