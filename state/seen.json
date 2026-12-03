@@ -104,8 +104,6 @@
  },
  "聽天下": {
   "guids": [
-   "7eb22b9e-942b-404c-b319-da72bcdcc256",
-   "ce0af027-4df5-420c-9277-bbfe2793ec3d",
    "7ee19d83-75f6-4755-a435-cd99aa5413d9",
    "8f858fa0-e489-4ced-a075-d0ce1c6ea121",
    "2486a1b8-cd32-4069-84d4-6aaa438030bd",
@@ -153,7 +151,9 @@
    "c9322d6d-589b-414b-b53a-4fc44bcec508",
    "a749710c-3c66-4a15-86ea-e36138ae8afa",
    "c74b12d1-56cd-4fce-953a-1f538f50abc0",
-   "53ba1fc1-e5f1-4fe3-b987-baa1fb95b03d"
+   "53ba1fc1-e5f1-4fe3-b987-baa1fb95b03d",
+   "b7e54a85-6847-45be-ac8f-d61d0e73e61d",
+   "b77935c4-e603-43a5-9e8c-475289161498"
   ]
  },
  "沈雲驄說財經": {
@@ -393,7 +393,9 @@
    "6b0810df19eabcafe8be2474",
    "6b095726becb6df492c658d1",
    "6b0d56c285a2d798d718a8ad",
-   "6b0e9c22e95eb67022bd3606"
+   "6b0e9c22e95eb67022bd3606",
+   "6b0ff9e585a2d798d7273ce6",
+   "6b1148b5999d920bf349f764"
   ]
  },
  "Money Talks": {
@@ -611,7 +613,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261119-technologynews.mp3[Wed, 18 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261124-technologynews.mp3[Mon, 23 Nov 2026 22:45:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261126-technologynews.mp3[Wed, 25 Nov 2026 22:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261201-technologynews.mp3[Mon, 30 Nov 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261201-technologynews.mp3[Mon, 30 Nov 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/cv-20261203-technologynews.mp3[Wed, 02 Dec 2026 22:00:00 +0000]"
   ]
  },
  "OBF": {
@@ -716,7 +719,10 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261201-dtdailynews-1.mp3[Mon, 30 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261130-dtdailynews-2b.mp3[Mon, 30 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261201-dtdailynews-2.mp3[Tue, 01 Dec 2026 10:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261202-dtdailynews-1.mp3[Tue, 01 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261202-dtdailynews-1.mp3[Tue, 01 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261202-dtdailynews-2.mp3[Wed, 02 Dec 2026 10:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261203-dtdailynews-1b.mp3[Wed, 02 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261203-dtdailynews-2.mp3[Thu, 03 Dec 2026 10:00:00 +0000]"
   ]
  },
  "Tech666": {
@@ -805,7 +811,8 @@
    "ff21628a-4aca-4e1e-9a1c-92f79349e3a2",
    "43c554fe-e145-4e85-af8f-04f57f621423",
    "4fd383e9-7eac-4740-8ecf-4d9fe3bc5591",
-   "b8d3f7d3-118a-4263-bc6c-969584f4bf2e"
+   "b8d3f7d3-118a-4263-bc6c-969584f4bf2e",
+   "5ba6dda1-3566-4a92-84c4-602e85865d05"
   ]
  },
  "The Journal": {
@@ -830,7 +837,8 @@
    "38e37664-e913-11f1-96a8-43173c25a434",
    "0655dc9c-ea84-11f1-ba7a-971bd45458d5",
    "09f15810-ed07-11f1-990c-977f6918403b",
-   "ab1556f8-edcd-11f1-ab8b-8fa755722574"
+   "ab1556f8-edcd-11f1-ab8b-8fa755722574",
+   "cc1a6368-ee98-11f1-95a6-73b9ef9b05b0"
   ]
  },
  "吳淡如人生實用商學院": {
@@ -861,7 +869,9 @@
    "c82c6314-b932-45a6-b85c-60bfd9e7e3bb",
    "109efa6b-129a-4d4d-b474-6a6a6901a93d",
    "437f0e04-0c36-4284-97b8-9ddaa89b5486",
-   "7939e417-f70d-4714-83cb-4bd1cec28efd"
+   "7939e417-f70d-4714-83cb-4bd1cec28efd",
+   "bae218c3-7943-447a-878d-a3b74366db43",
+   "aa163125-1130-4ed9-8405-995ef10ebc64"
   ]
  },
  "The Long Game": {
@@ -880,7 +890,8 @@
    "07483b94-39b9-11f1-bbe4-af0376400129",
    "07331908-39b9-11f1-bbe4-eb2f81b4fb37",
    "06f4b154-39b9-11f1-bbe4-075446e4b531",
-   "06df4986-39b9-11f1-bbe4-63e68c6f6a50"
+   "06df4986-39b9-11f1-bbe4-63e68c6f6a50",
+   "0843fd1c-39b9-11f1-bbe4-ff2bb44cb856"
   ]
  }
 }
