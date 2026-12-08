@@ -407,7 +407,8 @@
    "6b0ff9e585a2d798d7273ce6",
    "6b1148b5999d920bf349f764",
    "6b129c94943b3cc612b5b3b9",
-   "6b1691bd26baed146f603852"
+   "6b1691bd26baed146f603852",
+   "6b17dcb56ff97a60419af8f7"
   ]
  },
  "Money Talks": {
@@ -698,7 +699,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261111-dtdailynews-1.mp3[Tue, 10 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261110-dtdailynews-2.mp3[Tue, 10 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261110-dtdailynews-1.mp3[Mon, 09 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261109-dtdailynews-2.mp3[Mon, 09 Nov 2026 10:00:00 +0000]",
@@ -747,7 +747,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261204-dtdailynews-1.mp3[Thu, 03 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261207-dtdailynews-2.mp3[Mon, 07 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261208-dtdailynews-1.mp3[Mon, 07 Dec 2026 22:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261207-dtdailynews-1.mp3[Sun, 06 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261207-dtdailynews-1.mp3[Sun, 06 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261208-dtdailynews-2.mp3[Tue, 08 Dec 2026 10:00:00 +0000]"
   ]
  },
  "Tech666": {
