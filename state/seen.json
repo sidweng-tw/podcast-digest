@@ -111,8 +111,6 @@
  },
  "聽天下": {
   "guids": [
-   "7576382b-1a85-4dd6-bfa9-1096e670afc2",
-   "648a7e3c-588a-4e6b-88af-78f575a8d43a",
    "d67fd14e-77cc-4538-a739-589a06677172",
    "4b1c7aa7-5ba8-4583-98a2-f6d076ac6a3a",
    "911d96d4-24cd-4913-bb36-092cb4785ce0",
@@ -160,7 +158,9 @@
    "b77935c4-e603-43a5-9e8c-475289161498",
    "aed9e894-5f73-4824-9568-4f47148054bc",
    "dc26cc76-d9a9-49ba-ab56-1ebd88df5f39",
-   "ed95ff9a-35cb-4969-8873-8024527003d4"
+   "ed95ff9a-35cb-4969-8873-8024527003d4",
+   "b8beab74-f107-4023-ba13-7c55f323e5fb",
+   "aa295214-a254-42f8-9609-5ae6d829f784"
   ]
  },
  "沈雲驄說財經": {
@@ -279,7 +279,8 @@
    "cmlyj75so0ax301w52dn261on",
    "cmlg2mni517um010ggj4o1ruv",
    "cmvjn8odl00ve01u5bcx65vob",
-   "cmwd1rb7u003601x1660i6566"
+   "cmwd1rb7u003601x1660i6566",
+   "cmxe5d24w003p01zk6m75a4yn"
   ]
  },
  "美股投資學-財女珍妮": {
@@ -790,7 +791,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20260804-creativecaptain.mp3[Tue, 04 Aug 2026 03:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261117-creativecaptain.mp3[Tue, 17 Nov 2026 03:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261124-creativecaptain-3.mp3[Tue, 24 Nov 2026 03:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261201-creativecaptain.mp3[Tue, 01 Dec 2026 03:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261201-creativecaptain.mp3[Tue, 01 Dec 2026 03:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261208-creativecaptain.mp3[Tue, 08 Dec 2026 03:00:00 +0000]"
   ]
  },
  "藍湖策略．數位轉型": {
