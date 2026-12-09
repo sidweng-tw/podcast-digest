@@ -113,7 +113,6 @@
  },
  "聽天下": {
   "guids": [
-   "d67fd14e-77cc-4538-a739-589a06677172",
    "4b1c7aa7-5ba8-4583-98a2-f6d076ac6a3a",
    "911d96d4-24cd-4913-bb36-092cb4785ce0",
    "05181133-571b-4db8-8b04-3aaf2cee4ab0",
@@ -162,7 +161,8 @@
    "dc26cc76-d9a9-49ba-ab56-1ebd88df5f39",
    "ed95ff9a-35cb-4969-8873-8024527003d4",
    "b8beab74-f107-4023-ba13-7c55f323e5fb",
-   "aa295214-a254-42f8-9609-5ae6d829f784"
+   "aa295214-a254-42f8-9609-5ae6d829f784",
+   "7c7b521a-3a8e-4ab6-96b2-850ecd19f026"
   ]
  },
  "沈雲驄說財經": {
@@ -941,6 +941,16 @@
    "06f4b154-39b9-11f1-bbe4-075446e4b531",
    "06df4986-39b9-11f1-bbe4-63e68c6f6a50",
    "0843fd1c-39b9-11f1-bbe4-ff2bb44cb856"
+  ]
+ },
+ "Sharp Tech with Ben Thompson": {
+  "guids": [
+   "https://sharptech.fm/member/episode/the-future-of-shopping-the-folly-of-imitating-amazon-q-a-on-cryptography-concerns-anthropic-advertising",
+   "https://sharptech.fm/member/episode/jensens-not-coming-back-adventures-in-agentic-commerce-q-a-on-united-gta-vi-i-phone-duo",
+   "https://sharptech.fm/member/episode/nvidia-after-jensen-huang-what-huang-meant-to-the-ai-ecosystem-washington-gets-its-revenge",
+   "https://sharptech.fm/member/episode/america-votes-against-data-centers-implications-for-big-tech-and-beyond-were-google-bears-right-all-along",
+   "https://sharptech.fm/member/episode/anthropic-opens-the-kimono-bubble-questions-and-frontier-costs-q-a-on-meta-starlink-brewers",
+   "https://sharptech.fm/member/episode/netflix-angst-the-end-of-the-internet-q-a-on-metas-vr-glasses-anthropic-alignment-you-can-see-everything"
   ]
  }
 }
