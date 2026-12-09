@@ -121,5 +121,10 @@
   {
     "name": "The Long Game",
     "feed": "https://feeds.megaphone.fm/VMP3740058044"
+  },
+  {
+    "name": "Sharp Tech with Ben Thompson",
+    "feed": "https://sharptech.fm/feed/podcast",
+    "title_exclude": "(Preview)"
   }
 ]
