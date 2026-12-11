@@ -367,7 +367,6 @@
  },
  "The Intelligence": {
   "guids": [
-   "6ad870aa3ad7f68551e3a1a2",
    "6ad73d9d6a9e2a41c3da84e6",
    "6ad5db120c6b30397bf5bec0",
    "6ad1fd1765f99a36ebb7243f",
@@ -416,7 +415,8 @@
    "6b17dcb56ff97a60419af8f7",
    "6b1937b694cc81165faf6eb0",
    "6b11a83dc67dfb838014b215",
-   "6b1a7b1a47dc059175576dc7"
+   "6b1a7b1a47dc059175576dc7",
+   "6b1bd31177a3c25383cfb894"
   ]
  },
  "Money Talks": {
@@ -712,7 +712,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261106-dtdailynews-1.mp3[Thu, 05 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261105-dtdailynews-2.mp3[Thu, 05 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261105-dtdailynews-1.mp3[Wed, 04 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261104-dtdailynews-2.mp3[Wed, 04 Nov 2026 10:00:00 +0000]",
@@ -761,7 +760,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261209-dtdailynews-1.mp3[Wed, 09 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261210-dtdailynews-1.mp3[Wed, 09 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261210-dtdailynews-2.mp3[Thu, 10 Dec 2026 10:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261211-dtdailynews-1.mp3[Thu, 10 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261211-dtdailynews-1.mp3[Thu, 10 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261211-dtdailynews-2.mp3[Fri, 11 Dec 2026 10:00:00 +0000]"
   ]
  },
  "Tech666": {
@@ -967,7 +967,8 @@
    "https://sharptech.fm/member/episode/nvidia-after-jensen-huang-what-huang-meant-to-the-ai-ecosystem-washington-gets-its-revenge",
    "https://sharptech.fm/member/episode/america-votes-against-data-centers-implications-for-big-tech-and-beyond-were-google-bears-right-all-along",
    "https://sharptech.fm/member/episode/anthropic-opens-the-kimono-bubble-questions-and-frontier-costs-q-a-on-meta-starlink-brewers",
-   "https://sharptech.fm/member/episode/netflix-angst-the-end-of-the-internet-q-a-on-metas-vr-glasses-anthropic-alignment-you-can-see-everything"
+   "https://sharptech.fm/member/episode/netflix-angst-the-end-of-the-internet-q-a-on-metas-vr-glasses-anthropic-alignment-you-can-see-everything",
+   "https://sharptech.fm/member/episode/what-apples-getting-wrong-with-i-os-the-scorched-earth-era-of-chip-controls-q-a-on-amazon-ai-tutoring-normie-clarity"
   ]
  },
  "下班經濟學（未來！華爾街）": {
