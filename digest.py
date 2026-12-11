@@ -92,9 +92,11 @@ def find_new(state):
         seen = state.setdefault(name, {"guids": []})
         first_time = not seen["guids"]
         for e in d.entries[:15]:
-            inc = f.get("title_include")  # 同一 feed 混多個節目時，只收標題含此字串的集數
-            if inc and inc not in e.get("title", ""):
-                continue
+            inc = f.get("title_include")  # 同一 feed 混多個節目時，只收標題含此字串的集數（字串或清單，含任一即收）
+            if inc:
+                incs = [inc] if isinstance(inc, str) else inc
+                if not any(x in e.get("title", "") for x in incs):
+                    continue
             exc = f.get("title_exclude")  # 標題含任一字串的集數不收（字串或清單）
             if exc:
                 excs = [exc] if isinstance(exc, str) else exc

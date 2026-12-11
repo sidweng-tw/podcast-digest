@@ -126,5 +126,13 @@
     "name": "Sharp Tech with Ben Thompson",
     "feed": "https://sharptech.fm/feed/podcast",
     "title_exclude": "(Preview)"
+  },
+  {
+    "name": "下班經濟學（未來！華爾街）",
+    "feed": "https://feeds.soundon.fm/podcasts/208dfd5b-d11b-4236-ab87-d8f0bf01d7d0.xml",
+    "title_include": [
+      "未來！華爾街",
+      "未來!華爾街"
+    ]
   }
 ]
