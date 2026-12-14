@@ -372,7 +372,6 @@
  },
  "The Intelligence": {
   "guids": [
-   "6ad73d9d6a9e2a41c3da84e6",
    "6ad5db120c6b30397bf5bec0",
    "6ad1fd1765f99a36ebb7243f",
    "6ad0f9cc3b418431370456ec",
@@ -421,7 +420,8 @@
    "6b1937b694cc81165faf6eb0",
    "6b11a83dc67dfb838014b215",
    "6b1a7b1a47dc059175576dc7",
-   "6b1bd31177a3c25383cfb894"
+   "6b1bd31177a3c25383cfb894",
+   "6b1fb823015392f23f9be080"
   ]
  },
  "Money Talks": {
@@ -722,8 +722,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261105-dtdailynews-1.mp3[Wed, 04 Nov 2026 22:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261104-dtdailynews-2.mp3[Wed, 04 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261104-dtdailynews-1.mp3[Tue, 03 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261103-dtdailynews-2.mp3[Tue, 03 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261111-dtdailynews-2.mp3[Wed, 11 Nov 2026 10:00:00 +0000]",
@@ -771,7 +769,9 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261210-dtdailynews-2.mp3[Thu, 10 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261211-dtdailynews-1.mp3[Thu, 10 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261211-dtdailynews-2.mp3[Fri, 11 Dec 2026 10:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261214-dtdailynews-1.mp3[Sun, 13 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261214-dtdailynews-1.mp3[Sun, 13 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261209-dtdailynews-2.mp3[Wed, 09 Dec 2026 10:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261214-dtdailynews-2.mp3[Mon, 14 Dec 2026 10:00:00 +0000]"
   ]
  },
  "Tech666": {
