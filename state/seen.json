@@ -1,7 +1,6 @@
 {
  "數位時代 Business Next": {
   "guids": [
-   "cmvf3gloq009c01xrgg0629wy",
    "cmvfculi800ky01026gl94jg5",
    "cmvax0u190kme01x91az29nfi",
    "cmv9ge4jc06pb01u78mig7i7a",
@@ -50,7 +49,8 @@
    "cmxehwo7f03kd01ysb4gzefar",
    "cmxhcn5ib08fk01ysbj3t0kjy",
    "cmxiy9oth09k501z4dmx4bngd",
-   "cmxn8zyck01ov01yaaaor74pc"
+   "cmxn8zyck01ov01yaaaor74pc",
+   "cmxoi3ab5000d01w4cvjb71fj"
   ]
  },
  "財經M平方": {
@@ -725,7 +725,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261103-dtdailynews-2.mp3[Tue, 03 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261111-dtdailynews-2.mp3[Wed, 11 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261112-dtdailynews-1.mp3[Wed, 11 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261112-dtdailynews-2.mp3[Thu, 12 Nov 2026 10:00:00 +0000]",
@@ -774,7 +773,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261214-dtdailynews-1.mp3[Sun, 13 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261209-dtdailynews-2.mp3[Wed, 09 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261214-dtdailynews-2.mp3[Mon, 14 Dec 2026 10:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261215-dtdailynews-1.mp3[Mon, 14 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261215-dtdailynews-1.mp3[Mon, 14 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261215-dtdailynews-2.mp3[Tue, 15 Dec 2026 10:00:00 +0000]"
   ]
  },
  "Tech666": {
