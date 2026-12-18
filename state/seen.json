@@ -375,7 +375,6 @@
  },
  "The Intelligence": {
   "guids": [
-   "6ad0aad75f788808a7715263",
    "6acf5699937a3c900fd4f56f",
    "6ace029d37f0bd18cc1c7df0",
    "6accaf58eea51f2aa376ee05",
@@ -424,7 +423,8 @@
    "6b1fb823015392f23f9be080",
    "6b2114eac51cea3034d97356",
    "6b2269bd247fa09b062095a7",
-   "6b23b856101177f3eb8ec8fb"
+   "6b23b856101177f3eb8ec8fb",
+   "6b250dac0651d777dbbc0f77"
   ]
  },
  "Money Talks": {
@@ -731,7 +731,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261116-dtdailynews-1.mp3[Sun, 15 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261116-dtdailynews-2.mp3[Mon, 16 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261117-dtdailynews-1.mp3[Mon, 16 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261117-dtdailynews-2.mp3[Tue, 17 Nov 2026 10:00:00 +0000]",
@@ -780,7 +779,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261216-dtdailynews-2.mp3[Wed, 16 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261217-dtdailynews-1.mp3[Wed, 16 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261217-dtdailynews-2.mp3[Thu, 17 Dec 2026 10:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261218-dtdailynews-1.mp3[Thu, 17 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261218-dtdailynews-1.mp3[Thu, 17 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261218-dtdailynews-2.mp3[Fri, 18 Dec 2026 10:00:00 +0000]"
   ]
  },
  "Tech666": {
@@ -1008,7 +1008,8 @@
    "https://sharptech.fm/member/episode/america-votes-against-data-centers-implications-for-big-tech-and-beyond-were-google-bears-right-all-along",
    "https://sharptech.fm/member/episode/anthropic-opens-the-kimono-bubble-questions-and-frontier-costs-q-a-on-meta-starlink-brewers",
    "https://sharptech.fm/member/episode/netflix-angst-the-end-of-the-internet-q-a-on-metas-vr-glasses-anthropic-alignment-you-can-see-everything",
-   "https://sharptech.fm/member/episode/what-apples-getting-wrong-with-i-os-the-scorched-earth-era-of-chip-controls-q-a-on-amazon-ai-tutoring-normie-clarity"
+   "https://sharptech.fm/member/episode/what-apples-getting-wrong-with-i-os-the-scorched-earth-era-of-chip-controls-q-a-on-amazon-ai-tutoring-normie-clarity",
+   "https://sharptech.fm/member/episode/building-new-computers-open-a-is-skydive-and-claude-widgets-apple-apps-and-physical-world-moats"
   ]
  },
  "下班經濟學（未來！華爾街）": {
