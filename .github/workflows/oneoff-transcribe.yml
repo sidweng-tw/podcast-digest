@@ -1,0 +1,35 @@
+name: oneoff-transcribe
+# 一次性：只在這個分支推送時執行，轉 The Intelligence 2026-12-17「Head in the sand: where is Saudi's MBS?」英文逐字稿。
+# 不動 main、不寄信、不改 state/seen.json。
+on:
+  push:
+    branches: ['oneoff/intelligence-1217-transcript']
+    paths: ['.github/workflows/oneoff-transcribe.yml', 'oneoff/transcribe_one.py']
+permissions:
+  contents: write
+concurrency:
+  group: oneoff-transcribe
+  cancel-in-progress: false
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q faster-whisper
+      - name: 下載音檔
+        run: |
+          curl -sSL --retry 3 -o /tmp/ep.mp3 "https://open.acast.com/public/streams/d556eb54-6160-4c85-95f4-47d9f5216c49/episodes/6b23b856101177f3eb8ec8fb.mp3"
+          ls -la /tmp/ep.mp3
+      - name: 轉錄
+        run: python oneoff/transcribe_one.py /tmp/ep.mp3 oneoff/intelligence-2026-12-17.txt
+      - name: 存回分支
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add oneoff/intelligence-2026-12-17.txt
+          git commit -m "Add transcript: The Intelligence 2026-12-17"
+          git push
