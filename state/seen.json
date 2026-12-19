@@ -1,7 +1,6 @@
 {
  "數位時代 Business Next": {
   "guids": [
-   "cmvax0u190kme01x91az29nfi",
    "cmv9ge4jc06pb01u78mig7i7a",
    "cmv7iwxhj0djp01wxfv7z9y2x",
    "cmv56sgpd01ed01y8385s6fyg",
@@ -50,7 +49,8 @@
    "cmxiy9oth09k501z4dmx4bngd",
    "cmxn8zyck01ov01yaaaor74pc",
    "cmxoi3ab5000d01w4cvjb71fj",
-   "cmxpxqype002z01ul3ayy8ngt"
+   "cmxpxqype002z01ul3ayy8ngt",
+   "cmxtkdzr604zy01ria3wzhe7q"
   ]
  },
  "財經M平方": {
@@ -120,9 +120,6 @@
  },
  "聽天下": {
   "guids": [
-   "84029047-9b89-4748-a136-09cbd38dea49",
-   "e8dd6f23-db26-4bc8-9e7d-66f419eefc2f",
-   "3b75cb70-06b9-4499-b4a2-b7e0baf8750e",
    "8af3eff1-49ae-49de-b77f-d1abc661e8ed",
    "ef2f45d2-2024-423f-99e7-4b6cc8f1312f",
    "4ba33a96-7537-4d30-978c-f176cb34a05e",
@@ -169,7 +166,10 @@
    "f3d207b8-562c-46d0-968b-756263500251",
    "50ca9f95-0697-416f-ad90-02e7526dbff6",
    "ca7e7e9a-270b-459a-8765-208ebfb86043",
-   "22f04bc9-4011-430f-8b79-497c10754c46"
+   "22f04bc9-4011-430f-8b79-497c10754c46",
+   "61522eed-878d-4983-96f8-31a2b6cb1e7a",
+   "37aee151-bf7b-46f6-afc3-1f1e7279177d",
+   "1b39a9e0-5fca-4657-abef-53a41df817e4"
   ]
  },
  "沈雲驄說財經": {
@@ -528,7 +528,8 @@
    "0211081a-5243-4c18-ac57-e7ece5cac75d",
    "72ae24ca-c363-47c7-bd64-0c6e7239605a",
    "5c7ecbc1-3889-43da-bb5e-ae734bf03240",
-   "2be9e3fa-fac9-46bc-bdf3-0787b6ac11d2"
+   "2be9e3fa-fac9-46bc-bdf3-0787b6ac11d2",
+   "d9f3c696-ac10-49e2-a5a7-b86cae0625cb"
   ]
  },
  "SemiAnalysis Weekly": {
@@ -888,7 +889,8 @@
    "8f55796c-b754-4a22-8016-cfd2465f2244",
    "f50d96c6-258c-4505-a59f-d1773673c1f1",
    "19d88b18-ceca-4d8c-ae0b-f4fa15f7a667",
-   "997528c6-ca8d-4c8c-85ba-dbb6cf15d175"
+   "997528c6-ca8d-4c8c-85ba-dbb6cf15d175",
+   "ab1349e0-816c-41ed-a702-a3d0c33535b6"
   ]
  },
  "The Journal": {
@@ -925,7 +927,8 @@
    "dfc8cede-f7ff-11f1-a409-53e1d82f3287",
    "ea1685de-f8cc-11f1-af23-7f70b55e2e36",
    "b9ddb26e-f9a0-11f1-b2cc-0bf5952cb2dc",
-   "b7413506-fa60-11f1-9832-ebdd052097c5"
+   "b7413506-fa60-11f1-9832-ebdd052097c5",
+   "1dbeaaf6-fb34-11f1-bc5f-c333f6660e1b"
   ]
  },
  "吳淡如人生實用商學院": {
@@ -975,7 +978,8 @@
    "507b1778-d5bf-4380-8712-0b517ca25aac",
    "65c8404b-eec3-4362-ae47-f72856fbb4a0",
    "0b3a9673-5d69-4ba9-9e56-a31a0c9400e7",
-   "73790940-1594-490d-bdcf-759e220f2da8"
+   "73790940-1594-490d-bdcf-759e220f2da8",
+   "a08e007e-f147-4967-a490-f6ecb69d0755"
   ]
  },
  "The Long Game": {
