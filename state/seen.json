@@ -1,7 +1,6 @@
 {
  "數位時代 Business Next": {
   "guids": [
-   "cmv9ge4jc06pb01u78mig7i7a",
    "cmv7iwxhj0djp01wxfv7z9y2x",
    "cmv56sgpd01ed01y8385s6fyg",
    "cmv4zvb2n09t701vk8ajh2vae",
@@ -50,7 +49,8 @@
    "cmxn8zyck01ov01yaaaor74pc",
    "cmxoi3ab5000d01w4cvjb71fj",
    "cmxpxqype002z01ul3ayy8ngt",
-   "cmxtkdzr604zy01ria3wzhe7q"
+   "cmxtkdzr604zy01ria3wzhe7q",
+   "cmxskqknp038n01rlhn7u6glp"
   ]
  },
  "財經M平方": {
@@ -116,12 +116,12 @@
    "cmxc1e2kx068i01xqf4nc0t2o",
    "cmxhjrgbn07w801yid01d3ajq",
    "cmxlzo66s01jv01zy7wu8e2do",
-   "cmxrn2vk8032g01tch2oq78t6"
+   "cmxrn2vk8032g01tch2oq78t6",
+   "cmxvz0kvw071001rwdqoq4ld4"
   ]
  },
  "聽天下": {
   "guids": [
-   "ef2f45d2-2024-423f-99e7-4b6cc8f1312f",
    "4ba33a96-7537-4d30-978c-f176cb34a05e",
    "7d375dfa-455a-4c62-9e50-b90b62eab64c",
    "71b0ffe1-a1bc-4616-b806-c8a0ec0aa977",
@@ -170,7 +170,8 @@
    "61522eed-878d-4983-96f8-31a2b6cb1e7a",
    "37aee151-bf7b-46f6-afc3-1f1e7279177d",
    "1b39a9e0-5fca-4657-abef-53a41df817e4",
-   "cb293d47-2a91-40bb-a273-c1a9c3460867"
+   "cb293d47-2a91-40bb-a273-c1a9c3460867",
+   "0bb1083b-b3cf-49db-9033-c42e47b5aa58"
   ]
  },
  "沈雲驄說財經": {
@@ -246,7 +247,8 @@
    "ce4c7c09-a973-4145-bb1b-b50b002f87e7",
    "cmx2qvxdk09qx01vg8vkm8j8k",
    "cmxc1ui9o03a901zmfh2l7r35",
-   "cmxinjmv902ub01zghysa3swr"
+   "cmxinjmv902ub01zghysa3swr",
+   "cmxwlag4b0bai01rjb16b8vpz"
   ]
  },
  "科技浪 Tech.wav": {
@@ -272,7 +274,8 @@
    "cmwsoo3s500r101s32jotdr0c",
    "cmx2qra3109ru01zfeqcpbxr4",
    "cmxcov6x405bt01z8bp9xcxf6",
-   "cmxmoyea202bv01zy3p88e1qm"
+   "cmxmoyea202bv01zy3p88e1qm",
+   "cmxwqlzog0caa01rjeee87km7"
   ]
  },
  "曼報": {
@@ -499,7 +502,8 @@
    "86230e5d-81ef-48b6-914b-3cf2f0b128fa",
    "b6fa7137-ff19-429c-b83c-9e0096c220d6",
    "f5a75efe-460c-44cf-925f-5b3c25647c64",
-   "4ebcb3be-1a2e-4060-b091-9dc2f299ac4c"
+   "4ebcb3be-1a2e-4060-b091-9dc2f299ac4c",
+   "56747508-3a25-46cf-874a-c353d91ef140"
   ]
  },
  "All-In Podcast": {
@@ -576,7 +580,8 @@
    "8bb20ac9-6a0e-5857-a0c3-e1bd8556b42f",
    "16672c03-4709-562a-b0e0-eed7cae8ba88",
    "33dc3e7b-6fb7-5e71-8910-91f8ea0aab40",
-   "3cbb9002-9fdf-5be6-88b6-9a3b92e9866a"
+   "3cbb9002-9fdf-5be6-88b6-9a3b92e9866a",
+   "d869e008-994b-552a-8e75-e95df8b92e27"
   ]
  },
  "Acquired": {
@@ -634,7 +639,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261123-technologytravelfar.mp3[Sun, 22 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261130-technologytravelfar.mp3[Sun, 29 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261207-technologytravelfar.mp3[Sun, 06 Dec 2026 22:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261214-technologytravelfar.mp3[Sun, 13 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261214-technologytravelfar.mp3[Sun, 13 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261221-technologytravelfar.mp3[Sun, 20 Dec 2026 22:00:00 +0000]"
   ]
  },
  "科技聽IC": {
@@ -734,7 +740,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261116-dtdailynews-2.mp3[Mon, 16 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261117-dtdailynews-1.mp3[Mon, 16 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261117-dtdailynews-2.mp3[Tue, 17 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261118-dtdailynews-1.mp3[Tue, 17 Nov 2026 22:00:00 +0000]",
@@ -783,7 +788,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261217-dtdailynews-1.mp3[Wed, 16 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261217-dtdailynews-2.mp3[Thu, 17 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261218-dtdailynews-1.mp3[Thu, 17 Dec 2026 22:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261218-dtdailynews-2.mp3[Fri, 18 Dec 2026 10:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261218-dtdailynews-2.mp3[Fri, 18 Dec 2026 10:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261221-dtdailynews-1.mp3[Sun, 20 Dec 2026 22:00:00 +0000]"
   ]
  },
  "Tech666": {
@@ -982,7 +988,8 @@
    "0b3a9673-5d69-4ba9-9e56-a31a0c9400e7",
    "73790940-1594-490d-bdcf-759e220f2da8",
    "a08e007e-f147-4967-a490-f6ecb69d0755",
-   "c41463ac-e828-435c-96a9-e8754ad5b0d1"
+   "c41463ac-e828-435c-96a9-e8754ad5b0d1",
+   "2cb6954d-91db-4976-9aa9-fa2486cf990b"
   ]
  },
  "The Long Game": {
