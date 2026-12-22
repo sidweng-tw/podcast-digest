@@ -379,7 +379,6 @@
  },
  "The Intelligence": {
   "guids": [
-   "6ace029d37f0bd18cc1c7df0",
    "6accaf58eea51f2aa376ee05",
    "6ac8c16cd3bfab176e10a5a7",
    "6ac76b2739599f7c56294e34",
@@ -428,7 +427,8 @@
    "6b2269bd247fa09b062095a7",
    "6b23b856101177f3eb8ec8fb",
    "6b250dac0651d777dbbc0f77",
-   "6b23b4df101177f3eb8cb50b"
+   "6b23b4df101177f3eb8cb50b",
+   "6b23d03433636db6fd1e9898"
   ]
  },
  "Money Talks": {
@@ -742,7 +742,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261118-dtdailynews-1.mp3[Tue, 17 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261118-dtdailynews-2.mp3[Wed, 18 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261119-dtdailynews-1.mp3[Wed, 18 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261119-dtdailynews-2.mp3[Thu, 19 Nov 2026 10:00:00 +0000]",
@@ -791,7 +790,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261218-dtdailynews-2.mp3[Fri, 18 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261221-dtdailynews-1.mp3[Sun, 20 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261221-dtdailynews-2.mp3[Mon, 21 Dec 2026 10:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-dtdailynews-1.mp3[Mon, 21 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-dtdailynews-1.mp3[Mon, 21 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-dtdailynews-2.mp3[Tue, 22 Dec 2026 10:00:00 +0000]"
   ]
  },
  "Tech666": {
@@ -945,7 +945,6 @@
  },
  "吳淡如人生實用商學院": {
   "guids": [
-   "bb35a19a-be9b-4950-ae58-950f82b4e177",
    "3c3d4119-4514-42d7-a285-8a36d9094890",
    "a278d2bf-99cf-4a7e-ac25-89e62b1c1c7f",
    "8725d12c-8e54-4aa2-a53e-415defc6d89d",
@@ -994,7 +993,8 @@
    "a08e007e-f147-4967-a490-f6ecb69d0755",
    "c41463ac-e828-435c-96a9-e8754ad5b0d1",
    "2cb6954d-91db-4976-9aa9-fa2486cf990b",
-   "35ce7b63-cc6e-4b08-bc41-10baa9042990"
+   "35ce7b63-cc6e-4b08-bc41-10baa9042990",
+   "2e7c664d-423f-4f1d-9d9c-09d959ed5723"
   ]
  },
  "The Long Game": {
