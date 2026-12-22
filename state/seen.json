@@ -122,7 +122,6 @@
  },
  "聽天下": {
   "guids": [
-   "4ba33a96-7537-4d30-978c-f176cb34a05e",
    "7d375dfa-455a-4c62-9e50-b90b62eab64c",
    "71b0ffe1-a1bc-4616-b806-c8a0ec0aa977",
    "2a8111da-59c1-4693-ac90-9270b4c753cf",
@@ -171,7 +170,8 @@
    "37aee151-bf7b-46f6-afc3-1f1e7279177d",
    "1b39a9e0-5fca-4657-abef-53a41df817e4",
    "cb293d47-2a91-40bb-a273-c1a9c3460867",
-   "0bb1083b-b3cf-49db-9033-c42e47b5aa58"
+   "0bb1083b-b3cf-49db-9033-c42e47b5aa58",
+   "3c70a1a7-0230-439d-bb7a-d0329ed913b6"
   ]
  },
  "沈雲驄說財經": {
@@ -674,7 +674,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261203-technologynews.mp3[Wed, 02 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261210-technologynews.mp3[Wed, 09 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261215-technologynews.mp3[Mon, 14 Dec 2026 22:45:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261217-technologynews.mp3[Wed, 16 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261217-technologynews.mp3[Wed, 16 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-technologynews.mp3[Mon, 21 Dec 2026 22:45:00 +0000]"
   ]
  },
  "OBF": {
@@ -741,7 +742,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261117-dtdailynews-2.mp3[Tue, 17 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261118-dtdailynews-1.mp3[Tue, 17 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261118-dtdailynews-2.mp3[Wed, 18 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261119-dtdailynews-1.mp3[Wed, 18 Nov 2026 22:00:00 +0000]",
@@ -790,7 +790,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261218-dtdailynews-1.mp3[Thu, 17 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261218-dtdailynews-2.mp3[Fri, 18 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261221-dtdailynews-1.mp3[Sun, 20 Dec 2026 22:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261221-dtdailynews-2.mp3[Mon, 21 Dec 2026 10:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261221-dtdailynews-2.mp3[Mon, 21 Dec 2026 10:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-dtdailynews-1.mp3[Mon, 21 Dec 2026 22:00:00 +0000]"
   ]
  },
  "Tech666": {
@@ -838,7 +839,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261124-creativecaptain-3.mp3[Tue, 24 Nov 2026 03:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261201-creativecaptain.mp3[Tue, 01 Dec 2026 03:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261208-creativecaptain.mp3[Tue, 08 Dec 2026 03:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261215-creativecaptain.mp3[Tue, 15 Dec 2026 03:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261215-creativecaptain.mp3[Tue, 15 Dec 2026 03:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-creativecaptain.mp3[Tue, 22 Dec 2026 03:00:00 +0000]"
   ]
  },
  "藍湖策略．數位轉型": {
@@ -991,7 +993,8 @@
    "73790940-1594-490d-bdcf-759e220f2da8",
    "a08e007e-f147-4967-a490-f6ecb69d0755",
    "c41463ac-e828-435c-96a9-e8754ad5b0d1",
-   "2cb6954d-91db-4976-9aa9-fa2486cf990b"
+   "2cb6954d-91db-4976-9aa9-fa2486cf990b",
+   "35ce7b63-cc6e-4b08-bc41-10baa9042990"
   ]
  },
  "The Long Game": {
