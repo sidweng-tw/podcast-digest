@@ -381,7 +381,6 @@
  },
  "The Intelligence": {
   "guids": [
-   "6ac8c16cd3bfab176e10a5a7",
    "6ac76b2739599f7c56294e34",
    "6ac617ea8f90a39dfc5baf52",
    "6ac4ce946c844f245fde3434",
@@ -430,7 +429,8 @@
    "6b250dac0651d777dbbc0f77",
    "6b23b4df101177f3eb8cb50b",
    "6b23d03433636db6fd1e9898",
-   "6b2ba3475b1d8a9994f634fd"
+   "6b2ba3475b1d8a9994f634fd",
+   "6b228c640ca69522b9da994d"
   ]
  },
  "Money Talks": {
@@ -746,7 +746,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261120-dtdailynews-1.mp3[Thu, 19 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261120-dtdailynews-2.mp3[Fri, 20 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261123-dtdailynews-1.mp3[Sun, 22 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261123-dtdailynews-2.mp3[Mon, 23 Nov 2026 10:00:00 +0000]",
@@ -795,7 +794,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-dtdailynews-2.mp3[Tue, 22 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261223-dtdailynews-1.mp3[Tue, 22 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261223-dtdailynews-2.mp3[Wed, 23 Dec 2026 10:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261224-dtdailynews-1.mp3[Wed, 23 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261224-dtdailynews-1.mp3[Wed, 23 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261224-dtdailynews-2.mp3[Thu, 24 Dec 2026 10:00:00 +0000]"
   ]
  },
  "Tech666": {
@@ -1062,7 +1062,8 @@
    "c0e9f8b0-e7f8-4d73-81d1-4d5f716aa0d0",
    "f5672811-08f1-4aa9-99cd-fe7dd359658e",
    "ad0d4032-772a-4877-822b-80d9e3acac41",
-   "dafab045-89f8-4f02-ba02-5fece80ddbe1"
+   "dafab045-89f8-4f02-ba02-5fece80ddbe1",
+   "44c3139a-d4f0-401e-8a42-b65e7e1830e9"
   ]
  }
 }
