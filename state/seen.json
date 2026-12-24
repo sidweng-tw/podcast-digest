@@ -122,7 +122,6 @@
  },
  "聽天下": {
   "guids": [
-   "2a8111da-59c1-4693-ac90-9270b4c753cf",
    "ce4ff636-4c9f-4d64-b60a-6d076021b529",
    "f3794594-6dbb-45c7-bd56-dbc09f47b290",
    "2bb83646-c343-4ee6-9433-559e5df34b72",
@@ -171,7 +170,8 @@
    "0bb1083b-b3cf-49db-9033-c42e47b5aa58",
    "3c70a1a7-0230-439d-bb7a-d0329ed913b6",
    "b0bd5f58-b57a-4cf1-9a94-c1aaf2d69770",
-   "fd082666-c5d6-46dd-9643-a0b0f2ecb01b"
+   "fd082666-c5d6-46dd-9643-a0b0f2ecb01b",
+   "59a95cd6-1e83-435a-9b34-917f150eca2c"
   ]
  },
  "沈雲驄說財經": {
@@ -536,7 +536,8 @@
    "72ae24ca-c363-47c7-bd64-0c6e7239605a",
    "5c7ecbc1-3889-43da-bb5e-ae734bf03240",
    "2be9e3fa-fac9-46bc-bdf3-0787b6ac11d2",
-   "d9f3c696-ac10-49e2-a5a7-b86cae0625cb"
+   "d9f3c696-ac10-49e2-a5a7-b86cae0625cb",
+   "51387285-5a73-4972-886b-9e527dc71192"
   ]
  },
  "SemiAnalysis Weekly": {
@@ -677,7 +678,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261210-technologynews.mp3[Wed, 09 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261215-technologynews.mp3[Mon, 14 Dec 2026 22:45:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261217-technologynews.mp3[Wed, 16 Dec 2026 22:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-technologynews.mp3[Mon, 21 Dec 2026 22:45:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-technologynews.mp3[Mon, 21 Dec 2026 22:45:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261224-technologynews.mp3[Wed, 23 Dec 2026 22:00:00 +0000]"
   ]
  },
  "OBF": {
@@ -744,7 +746,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261119-dtdailynews-2.mp3[Thu, 19 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261120-dtdailynews-1.mp3[Thu, 19 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261120-dtdailynews-2.mp3[Fri, 20 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261123-dtdailynews-1.mp3[Sun, 22 Nov 2026 22:00:00 +0000]",
@@ -793,7 +794,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-dtdailynews-1.mp3[Mon, 21 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261222-dtdailynews-2.mp3[Tue, 22 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261223-dtdailynews-1.mp3[Tue, 22 Dec 2026 22:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261223-dtdailynews-2.mp3[Wed, 23 Dec 2026 10:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261223-dtdailynews-2.mp3[Wed, 23 Dec 2026 10:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261224-dtdailynews-1.mp3[Wed, 23 Dec 2026 22:00:00 +0000]"
   ]
  },
  "Tech666": {
@@ -944,12 +946,12 @@
    "b7413506-fa60-11f1-9832-ebdd052097c5",
    "1dbeaaf6-fb34-11f1-bc5f-c333f6660e1b",
    "2f4780da-fd83-11f1-9535-cb80d6818cd1",
-   "b32dc7de-fe4a-11f1-9256-4ff9a95bfe53"
+   "b32dc7de-fe4a-11f1-9256-4ff9a95bfe53",
+   "de2c3eb0-ff13-11f1-a242-cf088e06c4ab"
   ]
  },
  "吳淡如人生實用商學院": {
   "guids": [
-   "a278d2bf-99cf-4a7e-ac25-89e62b1c1c7f",
    "8725d12c-8e54-4aa2-a53e-415defc6d89d",
    "c0d54198-2552-4b85-ace7-ea2c3c3c585a",
    "40aedfee-d2b6-41e1-bcc7-c572bf6a8cce",
@@ -998,7 +1000,8 @@
    "2cb6954d-91db-4976-9aa9-fa2486cf990b",
    "35ce7b63-cc6e-4b08-bc41-10baa9042990",
    "2e7c664d-423f-4f1d-9d9c-09d959ed5723",
-   "69f925b9-1c3a-4f5a-adbc-e587e6d78b50"
+   "69f925b9-1c3a-4f5a-adbc-e587e6d78b50",
+   "6d9ad4b2-a13b-45e6-b238-374eda018d37"
   ]
  },
  "The Long Game": {
@@ -1038,7 +1041,8 @@
  },
  "下班經濟學（未來！華爾街）": {
   "guids": [
-   "050010b5-2b7b-493f-bad1-4da6eeac5f71"
+   "050010b5-2b7b-493f-bad1-4da6eeac5f71",
+   "0add0be8-b6ce-431d-9b70-60ed2701b0fc"
   ]
  },
  "a16z Podcast": {
