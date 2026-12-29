@@ -386,7 +386,6 @@
  },
  "The Intelligence": {
   "guids": [
-   "6ac617ea8f90a39dfc5baf52",
    "6ac4ce946c844f245fde3434",
    "6ad9d01c3ad7f68551457388",
    "6adb2359a25058b22ad882a3",
@@ -435,7 +434,8 @@
    "6b23d03433636db6fd1e9898",
    "6b2ba3475b1d8a9994f634fd",
    "6b228c640ca69522b9da994d",
-   "6b324417112fc83e7f3c1069"
+   "6b324417112fc83e7f3c1069",
+   "6b33956b07fa1cdf1b055ae7"
   ]
  },
  "Money Talks": {
@@ -760,7 +760,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261124-dtdailynews-1.mp3[Mon, 23 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261124-dtdailynews-2.mp3[Tue, 24 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261125-dtdailynews-2.mp3[Wed, 25 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261125-dtdailynews-1.mp3[Tue, 24 Nov 2026 22:00:00 +0000]",
@@ -809,7 +808,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261224-dtdailynews-2.mp3[Thu, 24 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261228-dtdailynews-1.mp3[Sun, 27 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261228-dtdailynews-2.mp3[Mon, 28 Dec 2026 10:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261229-dtdailynews-1.mp3[Mon, 28 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261229-dtdailynews-1.mp3[Mon, 28 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261229-dtdailynews-2.mp3[Tue, 29 Dec 2026 10:00:00 +0000]"
   ]
  },
  "Tech666": {
@@ -964,7 +964,8 @@
    "2f4780da-fd83-11f1-9535-cb80d6818cd1",
    "b32dc7de-fe4a-11f1-9256-4ff9a95bfe53",
    "de2c3eb0-ff13-11f1-a242-cf088e06c4ab",
-   "3d5a7c2a-02ee-11f2-b942-2f232d70837f"
+   "3d5a7c2a-02ee-11f2-b942-2f232d70837f",
+   "0c073116-0377-11f2-a60d-c31c33036874"
   ]
  },
  "吳淡如人生實用商學院": {
@@ -1082,7 +1083,8 @@
    "dafab045-89f8-4f02-ba02-5fece80ddbe1",
    "44c3139a-d4f0-401e-8a42-b65e7e1830e9",
    "1727c28c-06e6-460b-94b2-6a87b21a1f26",
-   "494794a3-ab09-4894-850a-f7a611705be6"
+   "494794a3-ab09-4894-850a-f7a611705be6",
+   "d11eab0d-1d14-4dfa-9bbd-76e68e8d6741"
   ]
  }
 }
