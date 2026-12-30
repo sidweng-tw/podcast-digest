@@ -80,7 +80,8 @@
    "c06b13cb-36b1-4c50-919b-e07615473cf6",
    "322b0e80-97b9-4eb4-9f01-bbcc5e37fc23",
    "6bb61750-ce31-4b72-92ed-d7479859185c",
-   "708d049d-b985-46e2-9404-7625662d6168"
+   "708d049d-b985-46e2-9404-7625662d6168",
+   "332ed4ad-fd41-4954-8bd6-24509162054c"
   ]
  },
  "財報狗": {
@@ -124,8 +125,6 @@
  },
  "聽天下": {
   "guids": [
-   "832a4221-ade6-468b-b3f1-79efd9e963a0",
-   "d39c1a79-ccd4-4eba-b4ed-799e85635ec8",
    "545a6905-48fd-4850-87e5-e9c6d130ec80",
    "f403b3f9-58a2-4cb8-a18e-0518f7e234f7",
    "3fb9f84a-17e0-48ff-ab53-62a368bd1fd0",
@@ -173,7 +172,9 @@
    "746c0375-a392-4578-8657-78793406bb47",
    "b60c2d8f-0adb-44ad-b03c-e6ec9162817c",
    "51e52e57-52aa-4006-9e37-6505d0eda8c3",
-   "86583d1e-b415-4891-bf49-6ca6494f3330"
+   "86583d1e-b415-4891-bf49-6ca6494f3330",
+   "06cf8835-4b71-4c8d-858f-ac0b8064e2d6",
+   "021cbbbc-9b1b-4636-b93d-cc1b3c6ed0ff"
   ]
  },
  "沈雲驄說財經": {
@@ -201,7 +202,8 @@
    "cmx4kt64b00pa01x753nr5mz9",
    "cmxeko4g2035e01yi827i93or",
    "cmxokkqvs007l01uu7ajk09mh",
-   "cmxym3rav00is01xbchos3gbf"
+   "cmxym3rav00is01xbchos3gbf",
+   "cmy8mnrtn061y01v46xap5imj"
   ]
  },
  "月球背面的經濟學": {
@@ -760,7 +762,6 @@
  },
  "DIGITIMES每日新聞": {
   "guids": [
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261124-dtdailynews-2.mp3[Tue, 24 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261125-dtdailynews-2.mp3[Wed, 25 Nov 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261125-dtdailynews-1.mp3[Tue, 24 Nov 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261126-dtdailynews-1.mp3[Wed, 25 Nov 2026 22:00:00 +0000]",
@@ -809,7 +810,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261228-dtdailynews-1.mp3[Sun, 27 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261228-dtdailynews-2.mp3[Mon, 28 Dec 2026 10:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261229-dtdailynews-1.mp3[Mon, 28 Dec 2026 22:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261229-dtdailynews-2.mp3[Tue, 29 Dec 2026 10:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261229-dtdailynews-2.mp3[Tue, 29 Dec 2026 10:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261230-dtdailynews-1.mp3[Tue, 29 Dec 2026 22:00:00 +0000]"
   ]
  },
  "Tech666": {
@@ -834,7 +836,8 @@
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261202-yaotech-2.mp3[Tue, 01 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261209-yaotech.mp3[Tue, 08 Dec 2026 22:00:00 +0000]",
    "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261216-yaotech.mp3[Tue, 15 Dec 2026 22:00:00 +0000]",
-   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261223-yaotech.mp3[Tue, 22 Dec 2026 22:00:00 +0000]"
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261223-yaotech.mp3[Tue, 22 Dec 2026 22:00:00 +0000]",
+   "https://media.blubrry.com/ic975broadcast/ins.blubrry.com/ic975broadcast/icv-20261230-yaotech.mp3[Tue, 29 Dec 2026 22:00:00 +0000]"
   ]
  },
  "科技領航家": {
@@ -970,7 +973,6 @@
  },
  "吳淡如人生實用商學院": {
   "guids": [
-   "4cf381a3-3b60-4ddd-9c3f-4789c2a4bdd8",
    "9acaac4c-aab4-48cb-80c2-dc80445720ea",
    "f058523e-c25a-4244-ad1b-eba946da31f8",
    "aaab0837-d765-4f97-a9ef-69d33736214c",
@@ -1019,7 +1021,8 @@
    "a4208ecf-2d2e-44ee-b8aa-3353433d5ffa",
    "a19b7924-b034-4742-b604-c86dda159826",
    "4ee4deeb-e19b-482d-a3df-8d0f00b14e6a",
-   "5474fe02-e1c0-4678-9395-1d06998205e9"
+   "5474fe02-e1c0-4678-9395-1d06998205e9",
+   "c7d64418-01ed-4e04-b300-c6c7fecb544c"
   ]
  },
  "The Long Game": {
